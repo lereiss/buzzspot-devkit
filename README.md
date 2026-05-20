@@ -27,8 +27,8 @@ If you discover a problem or have general questions regarding the dataset, don't
 ## Install packages
 
 ```bash
-git clone https://github.com/lereiss/buzzset-dev-kit-test.git
-cd buzzset-dev-kit-test
+git clone https://github.com/lereiss/buzzspot-devkit.git
+cd buzzspot-devkit
 ```
 and use the pyproject.toml with (using pip or uv package manager):
 ### via [**uv**](https://docs.astral.sh/uv/) package manager
